@@ -1,0 +1,291 @@
+.claim {
+  display: grid;
+  gap: 2px;
+  padding: 10px 16px;
+}
+.claim__who {
+  font-size: 14.5px;
+  color: var(--ink-2);
+}
+.claim__formula {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 24px;
+}
+
+/* ───────── Gráfico ───────── */
+.chart {
+  position: relative;
+}
+.chart__svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #fffdf8;
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius);
+  touch-action: none;
+}
+.chart__grid {
+  stroke: rgba(31, 36, 48, 0.08);
+  stroke-width: 1;
+}
+.chart__axis {
+  stroke: var(--ink);
+  stroke-width: 1.2;
+}
+.chart__tick {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  fill: var(--ink-3);
+}
+.chart__axis-label {
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  font-weight: 600;
+  fill: var(--ink-2);
+}
+.chart__region {
+  fill: rgba(47, 79, 127, 0.07);
+}
+.chart__n0 {
+  stroke: var(--blue);
+  stroke-width: 2;
+  stroke-dasharray: 6 4;
+}
+.chart__n0-label {
+  font-family: var(--font-math);
+  font-style: italic;
+  font-size: 15px;
+  font-weight: 600;
+  fill: var(--blue);
+}
+.chart__f {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2.6;
+  stroke-linejoin: round;
+}
+.chart__bound {
+  fill: none;
+  stroke-width: 2.2;
+  stroke-dasharray: 9 5;
+  stroke-linejoin: round;
+}
+.chart__bound--up {
+  stroke: var(--brass);
+}
+.chart__bound--low {
+  stroke: var(--teal);
+}
+.chart__bad-dot {
+  fill: var(--rust);
+  stroke: #fffdf8;
+  stroke-width: 2;
+}
+.chart__bad-run {
+  fill: var(--rust);
+}
+.chart__lab {
+  font-family: var(--font-math);
+  font-style: italic;
+  font-size: 15px;
+  font-weight: 600;
+  fill: var(--ink);
+}
+.chart__marker line {
+  stroke-width: 2;
+  stroke-dasharray: 3 3;
+}
+.chart__marker circle {
+  fill: none;
+  stroke-width: 3;
+}
+.chart__marker text {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 700;
+}
+.chart__marker--bad line,
+.chart__marker--bad circle {
+  stroke: var(--rust);
+}
+.chart__marker--bad text {
+  fill: var(--rust);
+}
+.chart__marker--good line,
+.chart__marker--good circle {
+  stroke: var(--teal);
+}
+.chart__marker--good text {
+  fill: var(--teal);
+}
+.chart__hover line {
+  stroke: var(--ink-3);
+  stroke-width: 1;
+}
+.chart__hover circle {
+  fill: var(--ink);
+  stroke: #fffdf8;
+  stroke-width: 2;
+}
+.chart__tip {
+  position: absolute;
+  top: 10px;
+  transform: translateX(-50%);
+  display: grid;
+  gap: 1px;
+  min-width: 150px;
+  padding: 6px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  background: rgba(251, 248, 242, 0.96);
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  pointer-events: none;
+  box-shadow: 2px 2px 0 rgba(31, 36, 48, 0.12);
+  z-index: 2;
+}
+.chart__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 6px;
+  font-size: 13.5px;
+}
+.chart__key {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.chart__key::before {
+  content: '';
+  width: 22px;
+  height: 0;
+  border-top: 3px solid var(--ink);
+}
+.chart__key--up::before {
+  border-top: 3px dashed var(--brass);
+}
+.chart__key--low::before {
+  border-top: 3px dashed var(--teal);
+}
+.chart__key--bad::before {
+  height: 6px;
+  border: 0;
+  border-radius: 2px;
+  background: var(--rust);
+}
+
+.zoom-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+/* ───────── Alavancas ───────── */
+.levers {
+  display: grid;
+  gap: 12px;
+}
+.lever {
+  display: grid;
+  gap: 4px;
+}
+.lever__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.lever__name {
+  font-size: 20px;
+  font-weight: 600;
+}
+.lever__value {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  font-weight: 600;
+  padding: 0 10px;
+  border-radius: 5px;
+  background: var(--brass-soft);
+  border: 1px solid rgba(168, 118, 31, 0.45);
+  min-width: 64px;
+  text-align: center;
+}
+.lever__input {
+  width: 110px;
+  min-height: 34px;
+  font-size: 17px;
+  text-align: center;
+}
+.lever__row {
+  display: grid;
+  grid-template-columns: 36px 1fr 36px;
+  gap: 8px;
+  align-items: center;
+}
+.lever__row .btn {
+  padding: 0;
+  font-size: 20px;
+}
+.condition {
+  padding: 8px 10px;
+  border-radius: var(--radius);
+  background: var(--paper);
+  border: 1px dashed var(--line-2);
+  font-size: 15px;
+  line-height: 1.6;
+}
+.condition .math {
+  white-space: normal;
+}
+
+.decide {
+  display: grid;
+  gap: 10px;
+}
+.decide__btn {
+  justify-content: flex-start;
+  text-align: left;
+  min-height: 62px;
+}
+.decide__btn span {
+  display: grid;
+}
+.decide__btn small {
+  font-weight: 500;
+  font-size: 13px;
+  opacity: 0.9;
+  white-space: normal;
+}
+
+.refute {
+  display: grid;
+  gap: 10px;
+}
+.refute__rounds {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.refute__dots {
+  display: inline-flex;
+  gap: 6px;
+}
+.refute__dots span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1.5px solid var(--ink);
+}
+.refute__dots span.on {
+  background: var(--teal);
+}
+.refute__dots span.cur {
+  background: var(--brass-fill);
+}

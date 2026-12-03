@@ -1,0 +1,321 @@
+.target-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 12px 18px;
+}
+.target-card__num {
+  font-family: var(--font-display);
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+}
+.target-card__chips {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/* ───────── Gaveteiro ───────── */
+.cabinet {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  background: #6b4a1c;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 4px #82590f;
+}
+.cabinet--big {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+}
+.cabinet--row {
+  gap: 3px;
+}
+.cabinet--grid {
+  grid-template-columns: repeat(16, minmax(0, 1fr));
+  gap: 4px;
+}
+.cabinet__hint {
+  margin-top: 8px;
+  font-size: 13.5px;
+}
+.drawer {
+  position: relative;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 4px;
+  min-width: 0;
+  padding: 6px 2px;
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+  background: linear-gradient(#f6ecd6, #e8d8b4);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  transition:
+    transform var(--t-fast) var(--ease),
+    background-color var(--t-fast);
+}
+.cabinet--big .drawer {
+  min-height: 112px;
+}
+.cabinet--row .drawer {
+  min-height: 176px;
+  padding: 6px 0;
+}
+.cabinet--grid .drawer {
+  min-height: 52px;
+  padding: 3px 0;
+}
+.drawer:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: #fff6df;
+}
+.drawer:disabled {
+  cursor: default;
+}
+.drawer__num {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.cabinet--big .drawer__num {
+  font-size: 15px;
+}
+.drawer__handle {
+  width: 60%;
+  max-width: 34px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--ink);
+  box-shadow: 0 2px 0 #82590f;
+}
+.drawer__card {
+  font-weight: 600;
+  font-size: 14px;
+  padding: 3px 4px;
+  border-radius: 3px;
+  background: #fff;
+  border: 1px solid var(--line-2);
+  animation: card-out var(--t-med) var(--ease);
+}
+.cabinet--big .drawer__card {
+  font-size: 20px;
+  padding: 4px 8px;
+}
+.cabinet--row .drawer__card {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 13px;
+  padding: 4px 2px;
+  animation: none;
+}
+.cabinet--grid .drawer__card {
+  font-size: 11px;
+  padding: 1px 2px;
+  letter-spacing: -0.03em;
+}
+@keyframes card-out {
+  from {
+    transform: translateY(8px) scale(0.9);
+    opacity: 0;
+  }
+}
+.drawer--out {
+  background: repeating-linear-gradient(135deg, #6f6148 0 4px, #625540 4px 8px);
+  border-color: #3d3426;
+  color: #fff;
+}
+.drawer--out .drawer__num {
+  color: #fff;
+}
+.drawer--out .drawer__handle {
+  background: #3d3426;
+  box-shadow: none;
+}
+.drawer--less,
+.drawer--greater,
+.drawer--decoy {
+  background: #d9d0bf;
+}
+.drawer--less .drawer__card {
+  border-color: var(--blue);
+}
+.drawer--greater .drawer__card {
+  border-color: var(--brass);
+}
+.drawer--found {
+  background: var(--teal);
+  color: #fff;
+}
+.drawer--found .drawer__num {
+  color: #fff;
+}
+.drawer--found .drawer__card {
+  border-color: #1b443c;
+  color: var(--ink);
+}
+
+.trail {
+  margin: 6px 0 0;
+  padding-left: 22px;
+  display: grid;
+  gap: 2px;
+  font-size: 14.5px;
+}
+
+.histo {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+}
+.histo__bar {
+  fill: var(--blue);
+}
+.histo__tick {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  fill: var(--ink-3);
+}
+
+/* ───────── Balança e moedas ───────── */
+.balance {
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  overflow: visible;
+}
+.balance__label {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 600;
+  fill: var(--ink-3);
+}
+.balance__count {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 700;
+  fill: var(--ink);
+}
+.coin-balance {
+  max-height: 260px;
+}
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.tools__hint {
+  font-size: 13px;
+  margin-left: 4px;
+}
+.tool {
+  padding: 5px 12px;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper-hi);
+  font-weight: 600;
+  font-size: 14px;
+}
+.tool--on.tool--left {
+  background: var(--blue);
+  color: #fff;
+}
+.tool--on.tool--right {
+  background: var(--brass);
+  color: #fff;
+}
+.tool--on.tool--table {
+  background: var(--ink);
+  color: #fff;
+}
+.tool--on.tool--accuse {
+  background: var(--rust);
+  color: #fff;
+}
+.coins {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 10px;
+  user-select: none;
+  touch-action: none;
+}
+.coin {
+  position: relative;
+  aspect-ratio: 1;
+  max-width: 58px;
+  width: 100%;
+  justify-self: center;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  background: radial-gradient(circle at 35% 30%, #f3dc9c, #d9b25f 60%, #b88d36);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 15px;
+  box-shadow: 0 3px 0 rgba(31, 36, 48, 0.55);
+  transition: transform var(--t-fast) var(--ease);
+}
+.coin svg {
+  position: absolute;
+  right: -2px;
+  top: -2px;
+  background: var(--teal);
+  color: #fff;
+  border-radius: 50%;
+  padding: 1px;
+}
+.coin--left {
+  outline: 4px solid var(--blue);
+  outline-offset: 2px;
+  transform: translateY(-3px);
+}
+.coin--right {
+  outline: 4px solid var(--brass);
+  outline-offset: 2px;
+  transform: translateY(-3px);
+}
+.coin--genuine {
+  background: radial-gradient(circle at 35% 30%, #eceae4, #c9c4b8 60%, #a49d8e);
+  color: var(--ink-2);
+}
+.coin--last {
+  animation: pulse 1.2s ease-in-out infinite;
+}
+@keyframes pulse {
+  50% {
+    box-shadow:
+      0 3px 0 rgba(31, 36, 48, 0.55),
+      0 0 0 8px rgba(46, 110, 98, 0.3);
+  }
+}
+.coin-counts {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 700px) {
+  .cabinet--grid {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+  .cabinet--big {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .coins {
+    gap: 6px;
+  }
+  .coin {
+    font-size: 12px;
+  }
+}

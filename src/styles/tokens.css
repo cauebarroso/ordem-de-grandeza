@@ -1,0 +1,54 @@
+:root {
+  /* Papel */
+  --paper: #f4efe6;
+  --paper-hi: #fbf8f2;
+  --paper-lo: #ebe3d5;
+  --paper-deep: #ddd1bc;
+  /* Tinta */
+  --ink: #1f2430;
+  --ink-2: #474c58;
+  --ink-3: #6e6a62;
+  --line: rgba(31, 36, 48, 0.16);
+  --line-2: rgba(31, 36, 48, 0.32);
+  --line-strong: rgba(31, 36, 48, 0.78);
+  /* Latão */
+  --brass: #a8761f;
+  --brass-ink: #82590f;
+  --brass-fill: #e3bd66;
+  --brass-fill-hi: #ecca7c;
+  --brass-soft: #f3e2b8;
+  /* Verdete (acerto) */
+  --teal: #2e6e62;
+  --teal-soft: #d5e7e0;
+  /* Óxido (erro, Duende) */
+  --rust: #a63a2b;
+  --rust-soft: #f2d8d1;
+  /* Azul de projeto (informação, gráficos) */
+  --blue: #2f4f7f;
+  --blue-soft: #d9e2ef;
+  /* Placa da máquina (barra superior) */
+  --plate: #232834;
+  --plate-2: #2e3442;
+  --plate-text: #efe8da;
+
+  --grid: rgba(47, 79, 127, 0.055);
+  --shadow-card: 3px 3px 0 rgba(31, 36, 48, 0.13);
+  --shadow-pop: 0 18px 48px rgba(31, 36, 48, 0.28), 4px 4px 0 rgba(31, 36, 48, 0.2);
+
+  --radius: 6px;
+  --radius-lg: 10px;
+
+  --font-display: 'Fraunces', 'Source Serif', Georgia, serif;
+  --font-ui: 'Plex Sans', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Plex Mono', 'Plex Sans', Consolas, monospace;
+  --font-math: 'Source Serif', 'Cambria Math', Georgia, serif;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --t-fast: 140ms;
+  --t-med: 260ms;
+}
+
+:root[data-motion='reduced'] {
+  --t-fast: 0ms;
+  --t-med: 0ms;
+}
