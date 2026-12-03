@@ -11,7 +11,8 @@ Quem assume cada parte é decisão da equipe.
 
 ## 0. Preparação (antes de começar)
 1. Abrir `release/ordem-de-grandeza.html` no Chrome/Edge da sala (duplo clique; não precisa de
-   internet). Plano B: `npm run dev` num notebook.
+   internet). Plano B: versão online (<https://cauebarroso.github.io/ordem-de-grandeza/>) ou
+   `npm run dev` num notebook.
 2. Tela cheia (F11) e zoom do navegador em 100%. O jogo foi desenhado para 1280×720.
 3. **Ajustes → Modo apresentação: ligado** (desbloqueia todas as encomendas).
 4. Decidir o som (botão de alto-falante na barra superior). Em sala grande, ligado ajuda.
@@ -97,7 +98,7 @@ Voltar à planta e abrir o **Caderno da Ordem** numa página (ex.: "2 · Notaç�
 mostrar o material de revisão desbloqueável.
 
 ### Plano B
-- Arquivo não abre: usar `npm run dev` (README) ou outro navegador.
+- Arquivo não abre: usar a versão online (link no README), `npm run dev` ou outro navegador.
 - Sem computador: as capturas de tela em `e2e/screenshots/` (geradas pelos testes) mostram todas as
   telas.
 

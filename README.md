@@ -8,6 +8,9 @@ que esses orçamentos são necessários, não sorte.
 
 **Equipe:** Cauê Jadão, César Ribeiro e Augusto Pereira.
 
+**Jogar online:** <https://cauebarroso.github.io/ordem-de-grandeza/> · **Código-fonte:**
+<https://github.com/cauebarroso/ordem-de-grandeza>
+
 - 6 oficinas, 26 encomendas (níveis), 78 engrenagens
 - Conteúdos: contagem de operações em laços · O, Ω e Θ · busca e limites inferiores · ordenação e
   divisão e conquista · algoritmos gulosos · P, NP e NP-completude
@@ -17,9 +20,11 @@ que esses orçamentos são necessários, não sorte.
 
 ## 1. Como jogar agora (sem instalar nada)
 
-Abra **`release/ordem-de-grandeza.html`** com duplo clique, de preferência no Chrome ou no Edge
-(Firefox e Safari não foram testados). O arquivo contém o jogo inteiro, com fontes, e não precisa
-de internet nem de servidor.
+- **Online:** <https://cauebarroso.github.io/ordem-de-grandeza/> (GitHub Pages).
+- **Offline:** abra **`release/ordem-de-grandeza.html`** com duplo clique. O arquivo contém o jogo
+  inteiro, com fontes, e não precisa de internet nem de servidor.
+
+Use de preferência o Chrome ou o Edge (Firefox e Safari não foram testados).
 
 > Para a apresentação: em **Ajustes → Modo apresentação**, todas as oficinas são desbloqueadas.
 
@@ -46,6 +51,10 @@ npm run dev          # abre em http://localhost:5173
 **Testes E2E:** usam o Google Chrome instalado. Sem Chrome, rode `npx playwright install chromium` e
 use `PW_CHANNEL=chromium npm run test:e2e`. O teste do arquivo único exige `npm run build:single`
 antes.
+
+**Versão online:** o branch `gh-pages` contém só `index.html`, cópia de
+`release/ordem-de-grandeza.html`. Para atualizá-la, rode `npm run build:single`, copie o arquivo
+para `index.html` nesse branch e faça push.
 
 ## 3. Créditos da equipe
 

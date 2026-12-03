@@ -17,7 +17,7 @@ avaliação), **MÉDIO** (prejudica experiência ou apresentação), **BAIXO** (
 | Os desafios estão corretos? | Todos os números são conferidos por testes (71 unitários): fórmulas contra simulação, ótimos contra força bruta, soluções únicas, consistência dos adversários, verificador exato para "todo n ≥ n₀". |
 | O feedback é didático? | Imediato a cada ação e com relatório em três partes (o que aconteceu / por quê / conceito). Erros comuns têm mensagens próprias. |
 | Há originalidade? | O conceito (jogador = processador; Duende = argumento de adversário; Tribunal de testemunhas c, n₀) não copia jogo existente. A moeda falsa é um quebra-cabeça clássico, adaptado com adversário e análise de limite inferior. |
-| Pode ser demonstrado? | Sim: arquivo único que abre offline; modo apresentação; roteiro de demonstração com resultados reprodutíveis. |
+| Pode ser demonstrado? | Sim: arquivo único que abre offline, versão online no GitHub Pages, modo apresentação e roteiro de demonstração com resultados reprodutíveis. |
 | A apresentação explica as escolhas? | `PRESENTATION_PLAN.md` cobre proposta, conteúdos, mecânicas, demonstração, justificativa e perguntas prováveis. |
 | Todos os requisitos obrigatórios foram cumpridos? | Sim — ver `REQUIREMENTS_MATRIX.md` (7 requisitos do jogo, 5 itens da apresentação, entrega de código e instruções). |
 

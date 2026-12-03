@@ -61,6 +61,9 @@ Ouro ao concluir.
 - **Créditos da equipe**: a tela "Sobre o jogo" não faz parte da suíte de layout; foi conferida por
   script no arquivo único em 1280×720 e 390×844 — linha "Equipe: Cauê Jadão, César Ribeiro e
   Augusto Pereira.", sem rolagem horizontal e sem erros no console.
+- **Versão online** (<https://cauebarroso.github.io/ordem-de-grandeza/>): a página servida tem o
+  mesmo tamanho do arquivo único; conferida por script no Chrome — carrega sem erros no console,
+  encomenda 1.1 jogada até o relatório (3/3) e créditos corretos em 390×844, sem rolagem horizontal.
 - **Paleta do gráfico** validada com o script de daltonismo da skill de visualização: separação
   ΔE 11,8 (protanopia) entre as curvas coloridas; f(n) em tinta neutra é intencional e tem
   codificação secundária (linha sólida × tracejada, rótulos diretos e legenda).

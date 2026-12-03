@@ -25,7 +25,7 @@ em `e2e/`; "UT" = teste unitário em `src/**/*.test.ts`.
 | 5.3 | Regras e mecânicas | `docs/PRESENTATION_PLAN.md` §4; `docs/GAME_DESIGN.md` §3–5 |
 | 5.4 | Demonstração prática | Roteiro passo a passo em `docs/PRESENTATION_PLAN.md` §5 (com plano B) |
 | 5.5 | Justificativa educacional | `docs/PRESENTATION_PLAN.md` §6 |
-| — | Código-fonte e instruções de execução | Repositório completo + `README.md` (três formas de executar) |
+| — | Código-fonte ou link de acesso, com instruções de execução | Repositório público <https://github.com/cauebarroso/ordem-de-grandeza>, jogo online em <https://cauebarroso.github.io/ordem-de-grandeza/> e `README.md` (online, arquivo único, `npm run dev` ou build) |
 
 ## 3. Conteúdos sugeridos (seção 2) — todos cobertos
 
